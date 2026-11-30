@@ -10,16 +10,17 @@ int main (void)
 {
 	printf("Starting Chenillard...\n");
 
-	int led = 0b000000001;
+	int led = 0b0000000001;
 
 	while(1){
-		if (led >= 0b100000000){
-			led = 0b000000001;
+		if (led >= 0b1000000000){
+			led = 0b0000000001;
 		}else {
 			led <<= 1;
 		}
 
-		printf("LED[%d]", led);
+		IOWR_ALTERA_AVALON_PIO_DATA(PIO_0_BASE, led);
+		printf("LED[%d]\n", led);
 
 
 		usleep(LOOP_WAIT);
