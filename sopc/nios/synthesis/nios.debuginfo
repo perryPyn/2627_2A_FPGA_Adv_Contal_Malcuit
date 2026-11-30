@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <EnsembleReport name="nios" kind="system" version="24.1" fabric="QSYS">
  <!-- Format version 24.1 1077 (Future versions may contain additional information.) -->
- <!-- 2026.11.30.08:40:53 -->
+ <!-- 2026.11.30.09:20:04 -->
  <!-- A collection of modules and connections -->
  <parameter name="clockCrossingAdapter">
   <type>com.altera.sopcmodel.ensemble.EClockAdapter</type>
@@ -53,7 +53,7 @@
  </parameter>
  <parameter name="generationId">
   <type>int</type>
-  <value>1796024451</value>
+  <value>1796026802</value>
   <derived>false</derived>
   <enabled>true</enabled>
   <visible>true</visible>
@@ -8064,33 +8064,6 @@ parameters are a RESULT of the module parameters. -->
   <endConnectionPoint>clk1</endConnectionPoint>
  </connection>
  <connection
-   name="intel_niosv_m_0.dbg_reset_out/clk_0.clk_in_reset"
-   kind="reset"
-   version="24.1"
-   start="intel_niosv_m_0.dbg_reset_out"
-   end="clk_0.clk_in_reset">
-  <parameter name="deviceFamily">
-   <type>java.lang.String</type>
-   <value>UNKNOWN</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <parameter name="generateLegacySim">
-   <type>boolean</type>
-   <value>false</value>
-   <derived>false</derived>
-   <enabled>true</enabled>
-   <visible>true</visible>
-   <valid>true</valid>
-  </parameter>
-  <startModule>intel_niosv_m_0</startModule>
-  <startConnectionPoint>dbg_reset_out</startConnectionPoint>
-  <endModule>clk_0</endModule>
-  <endConnectionPoint>clk_in_reset</endConnectionPoint>
- </connection>
- <connection
    name="intel_niosv_m_0.data_manager/mm_interconnect_0.intel_niosv_m_0_data_manager"
    kind="avalon"
    version="24.1"
@@ -9223,14 +9196,6 @@ parameters are a RESULT of the module parameters. -->
   <version>24.1</version>
  </plugin>
  <plugin>
-  <instanceCount>1</instanceCount>
-  <name>reset</name>
-  <type>com.altera.entityinterfaces.IElementClass</type>
-  <subtype>com.altera.entityinterfaces.IConnection</subtype>
-  <displayName>Reset Connection</displayName>
-  <version>24.1</version>
- </plugin>
- <plugin>
   <instanceCount>7</instanceCount>
   <name>avalon</name>
   <type>com.altera.entityinterfaces.IElementClass</type>
@@ -9263,5 +9228,5 @@ parameters are a RESULT of the module parameters. -->
   <version>24.1</version>
  </plugin>
  <reportVersion>24.1 1077</reportVersion>
- <uniqueIdentifier>DC567B68B26F000001A22B6643AE</uniqueIdentifier>
+ <uniqueIdentifier>DC567B68B26F000001A22B8A23FB</uniqueIdentifier>
 </EnsembleReport>

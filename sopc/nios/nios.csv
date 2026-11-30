@@ -1,12 +1,12 @@
-# system info nios on 2026.11.30.08:40:50
+# system info nios on 2026.11.30.09:20:01
 system_info:
 name,value
 DEVICE,5CSEBA6U23I7
 DEVICE_FAMILY,Cyclone V
-GENERATION_ID,1796024447
+GENERATION_ID,1796026798
 #
 #
-# Files generated for nios on 2026.11.30.08:40:50
+# Files generated for nios on 2026.11.30.09:20:01
 files:
 filepath,kind,attributes,module,is_top
 simulation/nios.vhd,VHDL,,nios,true

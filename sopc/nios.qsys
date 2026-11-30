@@ -116,6 +116,7 @@
    internal="pio_0.external_connection"
    type="conduit"
    dir="end" />
+ <interface name="reset" internal="clk_0.clk_in_reset" type="reset" dir="end" />
  <module name="clk_0" kind="clock_source" version="24.1" enabled="1">
   <parameter name="clockFrequency" value="50000000" />
   <parameter name="clockFrequencyKnown" value="true" />
@@ -317,11 +318,6 @@
    version="24.1"
    start="clk_0.clk_reset"
    end="onchip_memory2_0.reset1" />
- <connection
-   kind="reset"
-   version="24.1"
-   start="intel_niosv_m_0.dbg_reset_out"
-   end="clk_0.clk_in_reset" />
  <connection
    kind="reset"
    version="24.1"
