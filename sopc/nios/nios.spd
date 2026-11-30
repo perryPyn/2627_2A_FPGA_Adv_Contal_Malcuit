@@ -29,21 +29,21 @@
    type="SYSTEM_VERILOG"
    library="rsp_mux" />
  <file
-   path="simulation/submodules/nios_mm_interconnect_0_rsp_demux_001.sv"
+   path="simulation/submodules/nios_mm_interconnect_0_rsp_demux_002.sv"
    type="SYSTEM_VERILOG"
-   library="rsp_demux_001" />
+   library="rsp_demux_002" />
  <file
    path="simulation/submodules/nios_mm_interconnect_0_rsp_demux.sv"
    type="SYSTEM_VERILOG"
    library="rsp_demux" />
  <file
-   path="simulation/submodules/nios_mm_interconnect_0_cmd_mux_001.sv"
+   path="simulation/submodules/nios_mm_interconnect_0_cmd_mux_002.sv"
    type="SYSTEM_VERILOG"
-   library="cmd_mux_001" />
+   library="cmd_mux_002" />
  <file
    path="simulation/submodules/altera_merlin_arbitrator.sv"
    type="SYSTEM_VERILOG"
-   library="cmd_mux_001" />
+   library="cmd_mux_002" />
  <file
    path="simulation/submodules/nios_mm_interconnect_0_cmd_mux.sv"
    type="SYSTEM_VERILOG"
@@ -77,9 +77,9 @@
    type="SYSTEM_VERILOG"
    library="intel_niosv_m_0_instruction_manager_wr_limiter" />
  <file
-   path="simulation/submodules/nios_mm_interconnect_0_router_005.sv"
+   path="simulation/submodules/nios_mm_interconnect_0_router_006.sv"
    type="SYSTEM_VERILOG"
-   library="router_005" />
+   library="router_006" />
  <file
    path="simulation/submodules/nios_mm_interconnect_0_router_004.sv"
    type="SYSTEM_VERILOG"
@@ -972,6 +972,50 @@
    path="simulation/submodules/nios_intel_niosv_m_0.vhd"
    type="VHDL"
    library="intel_niosv_m_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_csr.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_clk_cnt.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_condt_det.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_condt_gen.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_fifo.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_mstfsm.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_rxshifter.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_txshifter.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_spksupp.v"
+   type="VERILOG"
+   library="i2c_0" />
+ <file
+   path="simulation/submodules/altera_avalon_i2c_txout.v"
+   type="VERILOG"
+   library="i2c_0" />
  <file path="simulation/nios.vhd" type="VHDL" />
  <topLevel name="nios" />
  <deviceFamily name="cyclonev" />

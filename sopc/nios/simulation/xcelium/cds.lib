@@ -14,14 +14,14 @@ DEFINE niosv_reset_controller                         ./libraries/niosv_reset_co
 DEFINE avalon_st_adapter                              ./libraries/avalon_st_adapter/                             
 DEFINE rsp_mux_002                                    ./libraries/rsp_mux_002/                                   
 DEFINE rsp_mux                                        ./libraries/rsp_mux/                                       
-DEFINE rsp_demux_001                                  ./libraries/rsp_demux_001/                                 
+DEFINE rsp_demux_002                                  ./libraries/rsp_demux_002/                                 
 DEFINE rsp_demux                                      ./libraries/rsp_demux/                                     
-DEFINE cmd_mux_001                                    ./libraries/cmd_mux_001/                                   
+DEFINE cmd_mux_002                                    ./libraries/cmd_mux_002/                                   
 DEFINE cmd_mux                                        ./libraries/cmd_mux/                                       
 DEFINE cmd_demux_002                                  ./libraries/cmd_demux_002/                                 
 DEFINE cmd_demux                                      ./libraries/cmd_demux/                                     
 DEFINE intel_niosv_m_0_instruction_manager_wr_limiter ./libraries/intel_niosv_m_0_instruction_manager_wr_limiter/
-DEFINE router_005                                     ./libraries/router_005/                                    
+DEFINE router_006                                     ./libraries/router_006/                                    
 DEFINE router_004                                     ./libraries/router_004/                                    
 DEFINE router_002                                     ./libraries/router_002/                                    
 DEFINE router                                         ./libraries/router/                                        
@@ -39,6 +39,7 @@ DEFINE pio_0                                          ./libraries/pio_0/
 DEFINE onchip_memory2_0                               ./libraries/onchip_memory2_0/                              
 DEFINE jtag_uart_0                                    ./libraries/jtag_uart_0/                                   
 DEFINE intel_niosv_m_0                                ./libraries/intel_niosv_m_0/                               
+DEFINE i2c_0                                          ./libraries/i2c_0/                                         
 DEFINE altera_ver                                     ./libraries/altera_ver/                                    
 DEFINE lpm_ver                                        ./libraries/lpm_ver/                                       
 DEFINE sgate_ver                                      ./libraries/sgate_ver/                                     
