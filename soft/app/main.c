@@ -6,21 +6,28 @@
 
 #include "altera_avalon_i2c.h" // I2C
 
+// LED
+#define LED_RESET 0b0000000001
+#define LED_MAX 0b1000000000
 #define LOOP_WAIT 500000 // en us
+
+// ADXL345
 #define DEVID 0x00
 #define I2C_ADRR 0x53
+#define POWER_CTL 0x2D
 
 int main(void) {
   printf("Starting Chenillard...\n");
 
-  int led = 0b0000000001;
+  int led = LED_RESET;
   uint8_t txbuffer[2];
   uint8_t rxbuffer[6];
   ALT_AVALON_I2C_STATUS_CODE status;
 
   while (1) {
-    if (led >= 0b1000000000) {
-      led = 0b0000000001;
+	// Chenillard
+    if (led >= LED_MAX) {
+      led = LED_RESET;
     } else {
       led <<= 1;
     }
