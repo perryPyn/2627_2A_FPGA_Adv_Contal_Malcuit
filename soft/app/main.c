@@ -4,7 +4,9 @@
 #include "system.h"
 #include "altera_avalon_pio_regs.h"
 
-#define LOOP_WAIT 500000
+//#include "altera_avalon_i2c.h" // I2C
+
+#define LOOP_WAIT 500000 // en us
 
 int main (void)
 {
@@ -21,7 +23,6 @@ int main (void)
 
 		IOWR_ALTERA_AVALON_PIO_DATA(PIO_0_BASE, led);
 		printf("LED[%d]\n", led);
-
 
 		usleep(LOOP_WAIT);
 	}
