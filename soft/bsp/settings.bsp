@@ -2,12 +2,12 @@
 <sch:Settings xmlns:sch="http://www.altera.com/embeddedsw/bsp/schema">
         <BspType>hal2</BspType>
         <BspVersion>default</BspVersion>
-        <BspGeneratedTimeStamp>Nov 30, 2026 9:28:05 AM</BspGeneratedTimeStamp>
-        <BspGeneratedUnixTimeStamp>1796027285322</BspGeneratedUnixTimeStamp>
+        <BspGeneratedTimeStamp>Dec 2, 2026 2:12:32 PM</BspGeneratedTimeStamp>
+        <BspGeneratedUnixTimeStamp>1796217152740</BspGeneratedUnixTimeStamp>
         <BspGeneratedLocation>/home/perrypyn/Projects/FPGA-adv/soft/bsp</BspGeneratedLocation>
         <BspSettingsFile>/home/perrypyn/Projects/FPGA-adv/soft/bsp/settings.bsp</BspSettingsFile>
         <SopcDesignFile>../../sopc/nios.sopcinfo</SopcDesignFile>
-        <SystemFileHash>9ada5037f27f23a55e035bca294d995f81ccb15e1bf2cc9ddf412d19bcd76e</SystemFileHash>
+        <SystemFileHash>93b5b6da1823c12ff3973ad8c1c43d3b303a9f4c7a66e0a3b77c39f33845232c</SystemFileHash>
         <JdiFile>default</JdiFile>
         <Cpu>intel_niosv_m_0</Cpu>
         <SchemaVersion>1.9</SchemaVersion>
@@ -612,20 +612,26 @@
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
-                <slaveDescriptor>intel_niosv_m_0_timer_sw_agent</slaveDescriptor>
+                <slaveDescriptor>i2c_0</slaveDescriptor>
                 <addressRange>0x00030000 - 0x0003003F</addressRange>
                 <addressSpan>64</addressSpan>
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
+                <slaveDescriptor>intel_niosv_m_0_timer_sw_agent</slaveDescriptor>
+                <addressRange>0x00030040 - 0x0003007F</addressRange>
+                <addressSpan>64</addressSpan>
+                <attributes/>
+        </MemoryMap>
+        <MemoryMap>
                 <slaveDescriptor>pio_0</slaveDescriptor>
-                <addressRange>0x00030040 - 0x0003004F</addressRange>
+                <addressRange>0x00030080 - 0x0003008F</addressRange>
                 <addressSpan>16</addressSpan>
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
                 <slaveDescriptor>jtag_uart_0</slaveDescriptor>
-                <addressRange>0x00030050 - 0x00030057</addressRange>
+                <addressRange>0x00030090 - 0x00030097</addressRange>
                 <addressSpan>8</addressSpan>
                 <attributes>printable</attributes>
         </MemoryMap>
